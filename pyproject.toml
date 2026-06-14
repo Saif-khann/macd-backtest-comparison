@@ -1,0 +1,14 @@
+[project]
+name = "macd-backtest-comparison"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "metatrader5>=5.0.5735",
+    "nautilus-trader>=1.221.0",
+    "numpy>=2.4.6",
+    "pandas<3.0.0",
+    "vectorbt>=0.28.2",
+    "yfinance>=1.4.1",
+]

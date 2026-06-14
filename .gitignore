@@ -1,0 +1,23 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Python/Cython artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+
+# Project Specific Data
+data/eurusd_1h.csv
+.python-version
+
+# IDEs and System Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
